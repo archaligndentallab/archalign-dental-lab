@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archalign Dental Lab - Digital Dentistry Solutions</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f7f9fc;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: #0b1f3a;
+  color: white;
+  padding: 15px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-img {
+  height: 60px;
+  width: auto;
+  border-radius: 8px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #d4af37;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+.hero {
+  background: linear-gradient(rgba(11,31,58,.85), rgba(11,31,58,.85)), url('https://images.unsplash.com/photo-1588776814546-ec7e7c7268f0');
+  background-size: cover;
+  background-position: center;
+  padding: 120px 8%;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 15px;
+  padding: 15px 35px;
+  background: #d4af37;
+  color: #0b1f3a;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+  border: 2px solid #d4af37;
+}
+
+.btn:hover {
+  background: transparent;
+  color: #d4af37;
+}
+
+.section {
+  padding: 80px 8%;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 38px;
+  color: #0b1f3a;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  text-align: center;
+  border-top: 4px solid #d4af37;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  color: #0b1f3a;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #666;
+}
+
+.features {
+  background: white;
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.features h2 {
+  margin-bottom: 50px;
+  color: #0b1f3a;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.feature-item {
+  padding: 20px;
+}
+
+.feature-item::before {
+  content: '✓';
+  color: #d4af37;
+  font-size: 28px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.feature-item p {
+  color: #0b1f3a;
+  font-weight: 600;
+}
+
+.form-section {
+  background: linear-gradient(rgba(11,31,58,.95), rgba(11,31,58,.95));
+  padding: 80px 8%;
+  color: white;
+}
+
+.form-section h2 {
+  color: #d4af37;
+  margin-bottom: 50px;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: auto;
+  background: rgba(255,255,255,0.05);
+  padding: 40px;
+  border-radius: 15px;
+  border: 1px solid #d4af37;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d4af37;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #999;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: #d4af37;
+  color: #0b1f3a;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #f0c250;
+}
+
+.contact-section {
+  padding: 80px 8%;
+  background: white;
+}
+
+.contact-section h2 {
+  color: #0b1f3a;
+  margin-bottom: 50px;
+}
+
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.contact-item {
+  text-align: center;
+}
+
+.contact-item h3 {
+  color: #d4af37;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.contact-item p {
+  color: #0b1f3a;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.contact-item a {
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  background: #0b1f3a;
+  color: white;
+  padding: 50px 8%;
+  text-align: center;
+  border-top: 3px solid #d4af37;
+}
+
+.footer h3 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin-bottom: 10px;
+}
+
+.whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #25D366;
+  color: white;
+  padding: 18px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: 0.3s;
+  z-index: 99;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.how-it-works {
+  padding: 80px 8%;
+  background: #f7f9fc;
+}
+
+.how-it-works h2 {
+  color: #0b1f3a;
+  margin-bottom: 50px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.step {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  border-left: 4px solid #d4af37;
+}
+
+.step-number {
+  font-size: 32px;
+  font-weight: 700;
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.step p {
+  color: #0b1f3a;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .hero h1 {
+    font-size: 35px;
+  }
+  
+  .hero p {
+    font-size: 16px;
+  }
+  
+  .section h2 {
+    font-size: 28px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-container">
+    <img src="logo.png" alt="Archalign Dental Lab Logo" class="logo-img">
+    <div class="logo-text">Archalign Dental Lab</div>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#send-case">Send Case</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Crafting Smiles with Excellence</h1>
+  <p>Digital Dental Laboratory delivering precision restorations, fast turnaround and reliable support for dentists.</p>
+  <p style="font-size: 16px; color: #d4af37; margin-bottom: 30px;">Digital Dentistry • Precision • Fast Delivery</p>
+  <a class="btn" href="#send-case">Send a Case</a>
+  <a class="btn" href="https://wa.me/918530667634" target="_blank">WhatsApp</a>
+</section>
+
+<section class="features">
+  <h2>Why Choose Archalign?</h2>
+  <div class="feature-list">
+    <div class="feature-item">
+      <p>24/7 Technician Support</p>
+    </div>
+    <div class="feature-item">
+      <p>Digital CAD/CAM Workflow</p>
+    </div>
+    <div class="feature-item">
+      <p>Premium Materials</p>
+    </div>
+    <div class="feature-item">
+      <p>Fast Turnaround</p>
+    </div>
+    <div class="feature-item">
+      <p>Quality Checked</p>
+    </div>
+    <div class="feature-item">
+      <p>Precision Fit</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2>About Us</h2>
+  <div style="max-width: 900px; margin: auto; text-align: center; color: #555; font-size: 16px; line-height: 1.8;">
+    <p>Archalign Dental Lab is a modern digital dental laboratory dedicated to providing high-quality restorations for dentists across India. We combine skilled craftsmanship with advanced digital technology to deliver precision, consistency, and reliable turnaround times.</p>
+    <p style="margin-top: 20px;">Our commitment to excellence and customer satisfaction has made us a trusted partner for dental professionals nationwide.</p>
+  </div>
+</section>
+
+<section class="how-it-works">
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="step-number">1</div>
+      <p>Send Your Case</p>
+    </div>
+    <div class="step">
+      <div class="step-number">2</div>
+      <p>Upload RX & STL</p>
+    </div>
+    <div class="step">
+      <div class="step-number">3</div>
+      <p>Digital Design</p>
+    </div>
+    <div class="step">
+      <div class="step-number">4</div>
+      <p>Manufacturing</p>
+    </div>
+    <div class="step">
+      <div class="step-number">5</div>
+      <p>Quality Check</p>
+    </div>
+    <div class="step">
+      <div class="step-number">6</div>
+      <p>Dispatch</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🦷 Zirconia Crowns & Bridges</h3>
+      <p>Premium zirconia restorations with excellent aesthetics and durability.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 PFM Crowns</h3>
+      <p>Porcelain fused to metal crowns for strength and natural appearance.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 Metal Crowns</h3>
+      <p>High-quality metal crowns for superior durability.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 Implant Prosthesis</h3>
+      <p>Custom implant crowns and abutments for perfect fit.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 Smart Abutments</h3>
+      <p>Precision-engineered abutments for optimal results.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 Hybrid Dentures</h3>
+      <p>Modern hybrid denture solutions for superior comfort.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 Overdentures</h3>
+      <p>Custom-designed overdentures for implant support.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 Acrylic Dentures</h3>
+      <p>High-quality acrylic dentures with perfect fit and finish.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 Digital Dentures</h3>
+      <p>CAD/CAM designed dentures for precision manufacturing.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 CAD/CAM Design</h3>
+      <p>Advanced digital design services for all restorations.</p>
+    </div>
+    <div class="card">
+      <h3>🦷 Digital Smile Workflow</h3>
+      <p>Complete digital workflow for smile design and execution.</p>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="send-case">
+  <h2>Send Your Case</h2>
+  <div class="form-container">
+    <form id="caseForm">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Dr. Your Name" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="+91 XXXXXXXXXX" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+      </div>
+      <div class="form-group">
+        <label for="clinic">Clinic Name</label>
+        <input type="text" id="clinic" name="clinic" placeholder="Your Clinic Name" required>
+      </div>
+      <div class="form-group">
+        <label for="service">Service Required</label>
+        <input type="text" id="service" name="service" placeholder="e.g., Zirconia Crown, Implant Crown" required>
+      </div>
+      <div class="form-group">
+        <label for="details">Case Details</label>
+        <textarea id="details" name="details" placeholder="Describe your case requirements..." required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="deadline">Required Delivery Date</label>
+        <input type="date" id="deadline" name="deadline" required>
+      </div>
+      <button type="submit" class="submit-btn">Submit Case</button>
+    </form>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-info">
+    <div class="contact-item">
+      <h3>📍 Address</h3>
+      <p>Beri Bagh Lane No.3,<br>Harsul T-Point,<br>Chhatrapati Sambhaji Nagar</p>
+    </div>
+    <div class="contact-item">
+      <h3>📞 Phone</h3>
+      <p><a href="tel:+918530597634">+91 8530597634</a></p>
+    </div>
+    <div class="contact-item">
+      <h3>💬 WhatsApp</h3>
+      <p><a href="https://wa.me/918530667634" target="_blank">+91 8530667634</a></p>
+    </div>
+    <div class="contact-item">
+      <h3>✉ Email</h3>
+      <p><a href="mailto:archaligndentallab@gmail.com">archaligndentallab@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <h3>Archalign Dental Lab</h3>
+  <p>Crafting Smiles with Excellence</p>
+  <p style="font-size: 14px; color: #999; margin-top: 20px;">© 2024 Archalign Dental Lab. All rights reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918530667634" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<script>
+  document.getElementById('caseForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you! Your case has been submitted. Our team will contact you shortly.');
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
